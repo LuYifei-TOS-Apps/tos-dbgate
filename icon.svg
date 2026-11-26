@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="DbGate">
+  <rect x="16" y="16" width="224" height="224" rx="45" fill="#134760"/>
+  <path d="M63 81v66c0 17 29 31 65 31s65-14 65-31V81" fill="none" stroke="#e8f7fc" stroke-width="10"/>
+  <ellipse cx="128" cy="81" rx="65" ry="31" fill="#51b5bc" stroke="#e8f7fc" stroke-width="10"/>
+  <path d="M63 114c0 17 29 31 65 31s65-14 65-31" fill="none" stroke="#e8f7fc" stroke-width="10"/>
+</svg>

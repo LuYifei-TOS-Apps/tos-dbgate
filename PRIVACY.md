@@ -1,0 +1,9 @@
+# DbGate for TOS privacy policy
+
+This package runs DbGate Community on your NAS. It stores app settings, database connection metadata, saved credentials, saved queries, and files that you create or upload in its app-data directory. Database queries and results are processed in the DbGate container and the browser. The browser may also keep session and interface settings in local storage. Docker Manager stores service logs according to the NAS log settings.
+
+The package maintainer does not receive these records. DbGate connects to the databases and SSH servers you configure and exchanges credentials and query data with them as needed. If you opt in to DbGate usage analytics, DbGate sends usage and environment statistics to its upstream analytics service. If you sign into DbGate Cloud, the upstream cloud service receives information necessary to sign in and any connections, scripts, or files you choose to store there. Plugin installation can also contact upstream package servers. Review the relevant service settings before enabling any of these features. [DbGate privacy policy](https://dbgate.io/privacy-policy/) · [DbGate Cloud documentation](https://docs.dbgate.io/dbgate/dbgate-cloud/)
+
+Access to the web app requires the generated administrator password. The service runs as an unprivileged account, and the initial password is stored in a file restricted to that account. Restrict access to the app-data directory, backups, and Docker Manager. Use HTTPS when proxying DbGate outside a trusted network.
+
+The NAS administrator sets retention for app files, logs and backups. Use DbGate to view, export, update, or delete saved connections and local data. To delete the full local copy, back it up if needed, then remove the app-data directory and any retained copies. Contact your NAS administrator for data requests. For packaging issues, use the repository's issue tracker and omit credentials or database content.
