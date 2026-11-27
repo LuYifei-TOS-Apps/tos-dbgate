@@ -1,7 +1,7 @@
 {
   "id": "dbgate",
-  "recipe": "dbgate-v1",
-  "version": "7.3.6.1",
+  "recipe": "dbgate-v2",
+  "version": "7.3.6.2",
   "publisher": "Lu Yifei",
   "official": "https://github.com/dbgate/dbgate",
   "help": "https://github.com/LuYifei-TOS-Apps/tos-dbgate#readme",
@@ -13,21 +13,21 @@
       "auth": "DbGate contributors",
       "descript": "Manage SQL and NoSQL databases from your NAS using the DbGate Community web client.",
       "important": "Open DbGate on port 19210. Follow the guide to retrieve the initial login password.",
-      "release_note": "Initial TOS package based on DbGate Community 7.3.6."
+      "release_note": "Declare the non-root numeric identity for every container."
     },
     "zh-cn": {
       "name": "DbGate",
       "auth": "DbGate 贡献者",
       "descript": "使用 DbGate 社区版网页客户端，在 NAS 上连接和管理 SQL 与 NoSQL 数据库。",
       "important": "使用 19210 端口打开 DbGate，首次登录口令见使用说明。",
-      "release_note": "基于 DbGate 社区版 7.3.6 的首个 TOS 版本。"
+      "release_note": "为每个容器声明非 root 的数字 UID 和 GID。"
     },
     "zh-hk": {
       "name": "DbGate",
       "auth": "DbGate 貢獻者",
       "descript": "使用 DbGate 社群版網頁用戶端，在 NAS 上連接及管理 SQL 與 NoSQL 資料庫。",
       "important": "使用 19210 連接埠開啟 DbGate，首次登入密碼見使用說明。",
-      "release_note": "基於 DbGate 社群版 7.3.6 的首個 TOS 版本。"
+      "release_note": "為每個容器宣告非 root 的數字 UID 和 GID。"
     }
   }
 }
